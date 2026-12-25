@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D0F1C"/>
+      <stop offset="55%" stop-color="#5C152A"/>
+      <stop offset="100%" stop-color="#180D16"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#FFD700" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#FFB6C1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#180D16" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg1)"/>
+  <circle cx="400" cy="255" r="240" fill="url(#glow1)"/>
+  <rect x="28" y="28" width="744" height="544" rx="28" fill="none" stroke="#FFD700" stroke-opacity="0.3" stroke-width="2"/>
+  <path d="M400 130 L424 196 L494 196 L438 238 L458 306 L400 264 L342 306 L362 238 L306 196 L376 196 Z" fill="#FFD700" opacity="0.9"/>
+  <path d="M400 325 C400 325 315 270 315 215 C315 182 345 162 372 174 C387 180 400 198 400 198 C400 198 413 180 428 174 C455 162 485 182 485 215 C485 270 400 325 400 325 Z" fill="#C62828" stroke="#FFD700" stroke-width="3" transform="translate(140 165) scale(0.65)"/>
+  <circle cx="145" cy="145" r="4" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="655" cy="120" r="5" fill="#FFD700" opacity="0.7"/>
+  <circle cx="200" cy="430" r="3.5" fill="#F8BBD0" opacity="0.75"/>
+  <circle cx="620" cy="450" r="4" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="120" cy="310" r="3" fill="#FFD700" opacity="0.6"/>
+  <circle cx="685" cy="295" r="3.5" fill="#F8BBD0" opacity="0.8"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#FFFFFF" font-style="italic">Our First Christmas</text>
+  <text x="400" y="468" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#F8BBD0" letter-spacing="4">REPLACE WITH YOUR PHOTO</text>
+</svg>
