@@ -4,7 +4,7 @@ const STORAGE_KEY = 'romantic-christmas-lang'
 
 const TRANSLATIONS = {
   en: {
-    pageTitle: 'Merry Christmas, My Love ❤️',
+    pageTitle: 'Seng Kimchou ❤️',
     welcome: {
       badge: 'A Romantic Christmas Surprise',
       greetingPrefix: 'Merry Christmas,',
@@ -202,7 +202,7 @@ const TRANSLATIONS = {
   },
 
   km: {
-    pageTitle: 'រីករាយថ្ងៃបុណ្យណូអែល អូនសម្លាញ់ ❤️',
+    pageTitle: 'Seng Kimchou ❤️',
     welcome: {
       badge: 'ការភ្ញាក់ផ្អើលដ៏រ៉ូមែនទិកសម្រាប់ថ្ងៃណូអែល',
       greetingPrefix: 'រីករាយថ្ងៃបុណ្យណូអែល,',
